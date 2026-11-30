@@ -1,5 +1,5 @@
-#ifndef POKEMONCARD_H
-#define POKEMONCARD_H
+#ifndef POKEMON_CARD_H
+#define POKEMON_CARD_H
 
 #include <string>
 #include <tuple>
@@ -25,10 +25,22 @@ public:
                 const std::string &familyName,
                 int evolutionLevel,
                 int maxHP,
-                const Attack &attack1,
-                const Attack &attack2);
+                int cost1, const std::string &description1, int damage1,
+                int cost2, const std::string &description2, int damage2);
 
     void displayInfo() override;
+
+    // Ajoute une énergie à l'énergie actuelle de chaque attaque
+    void addEnergy();
+    // Remet les HP au maximum
+    void heal();
+    void takeDamage(int damage);
+    bool isAlive() const;
+
+    int getAttackCount() const;
+    bool hasEnoughEnergy(int attackIndex) const;
+    const std::string &getAttackDescription(int attackIndex) const;
+    int getAttackDamage(int attackIndex) const;
 };
 
 #endif

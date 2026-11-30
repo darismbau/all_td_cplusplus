@@ -1,5 +1,5 @@
-#ifndef ENERGYCARD_H
-#define ENERGYCARD_H
+#ifndef ENERGY_CARD_H
+#define ENERGY_CARD_H
 
 #include <string>
 #include "card.h"
@@ -11,6 +11,8 @@ private:
 
 public:
     EnergyCard(const std::string &energyType);
+
+    const std::string &getEnergyType() const;
 
     void displayInfo() override;
 };
