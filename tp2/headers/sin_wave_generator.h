@@ -4,7 +4,6 @@
 #include <vector>
 #include "time_series_generator.h"
 
-// Série temporelle f(x) = A * sin(omega * x + phi)
 class SinWaveGenerator : public TimeSeriesGenerator
 {
 private:
