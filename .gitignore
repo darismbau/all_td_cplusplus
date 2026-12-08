@@ -14,3 +14,6 @@
 # fichiers générés par CLion (après !*/ sinon la règle serait annulée)
 cmake-build-*/
 .idea/
+# fichiers temporaires de vim
+*.swp
+*.swo
