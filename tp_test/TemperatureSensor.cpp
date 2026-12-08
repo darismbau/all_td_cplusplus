@@ -15,9 +15,6 @@ TemperatureSensor::TemperatureSensor(const TemperatureSensor& other) : Sensor(ot
 	this->measurementRange = other.measurementRange;
 }
 
-TemperatureSensor::~TemperatureSensor() {
-}
-
 int TemperatureSensor::getMeasurementRange() const {
 	return measurementRange;
 }

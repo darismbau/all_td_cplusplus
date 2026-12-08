@@ -32,9 +32,6 @@ Sensor::Sensor(const Sensor& other) {
 	this->isOutOfOrder = other.isOutOfOrder;
 }
 
-Sensor::~Sensor() {
-}
-
 string Sensor::getSensorId() const {
 	return sensorId;
 }
@@ -93,7 +90,7 @@ void Sensor::setIsOutOfOrder(bool isOutOfOrder) {
 
 void Sensor::calibrate() const {
 	if (isOutOfOrder) {
-		cout << "Sensor " << sensorId << " is out of order" << endl;
+		cout << "sensor " << sensorId << " is out of order" << endl;
 	} else {
 		cout << "Calibrating sensor " << sensorId << " at " << samplingRateHz << " Hz" << endl;
 	}

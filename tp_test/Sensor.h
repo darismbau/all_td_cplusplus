@@ -21,7 +21,6 @@ public:
 	Sensor();
 	Sensor(string sensorId, string model, string location, int installationYear, double samplingRateHz, double powerDrawMw, bool isOutOfOrder);
 	Sensor(const Sensor& other);
-	virtual ~Sensor();
 
 	string getSensorId() const;
 	string getModel() const;

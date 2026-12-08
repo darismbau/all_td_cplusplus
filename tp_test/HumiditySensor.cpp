@@ -15,9 +15,6 @@ HumiditySensor::HumiditySensor(const HumiditySensor& other) : Sensor(other) {
 	this->accuracyPercent = other.accuracyPercent;
 }
 
-HumiditySensor::~HumiditySensor() {
-}
-
 int HumiditySensor::getAccuracyPercent() const {
 	return accuracyPercent;
 }

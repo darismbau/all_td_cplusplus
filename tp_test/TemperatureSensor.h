@@ -12,13 +12,12 @@ public:
 	TemperatureSensor();
 	TemperatureSensor(string sensorId, string model, string location, int installationYear, double samplingRateHz, double powerDrawMw, bool isOutOfOrder, int measurementRange);
 	TemperatureSensor(const TemperatureSensor& other);
-	~TemperatureSensor();
 
 	int getMeasurementRange() const;
 	void setMeasurementRange(int measurementRange);
 
-	string getType() const override;
-	void printInfo() const override;
+	string getType() const;
+	void printInfo() const;
 };
 
 #endif

@@ -15,9 +15,6 @@ WindSensor::WindSensor(const WindSensor& other) : Sensor(other) {
 	this->bladeCount = other.bladeCount;
 }
 
-WindSensor::~WindSensor() {
-}
-
 int WindSensor::getBladeCount() const {
 	return bladeCount;
 }
